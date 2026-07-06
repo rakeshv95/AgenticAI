@@ -1,0 +1,50 @@
+[
+  {
+    "id": "prod-galaxy-a55",
+    "title": "Samsung Galaxy A55",
+    "category": "smartphone",
+    "content": "The Samsung Galaxy A55 is a mid-range smartphone available at ₹32,999. It features a 6.6-inch Super AMOLED display with 120Hz refresh rate, an Exynos 1480 processor, 6GB RAM, 128GB internal storage, and a 50MP main camera with optical image stabilization. The battery capacity is 5000mAh with 25W fast charging support. The device is IP67 rated for dust and water resistance. It runs One UI 6.1 based on Android 14 and comes with Samsung Knox security. Warranty is 1 year manufacturer warranty."
+  },
+  {
+    "id": "prod-redmi-note-13",
+    "title": "Xiaomi Redmi Note 13",
+    "category": "smartphone",
+    "content": "The Xiaomi Redmi Note 13 is priced at ₹18,999 and targets budget-conscious buyers who want strong camera performance. It has a 6.67-inch AMOLED display with 120Hz refresh rate, Snapdragon 685 processor, 8GB RAM, 256GB storage, and a 108MP primary camera. The 5000mAh battery supports 33W fast charging. It runs MIUI 14 on Android 13. Warranty is 1 year manufacturer warranty. The device does not have an IP rating."
+  },
+  {
+    "id": "prod-oneplus-nord-ce3",
+    "title": "OnePlus Nord CE 3 Lite",
+    "category": "smartphone",
+    "content": "The OnePlus Nord CE 3 Lite costs ₹16,999 and is a budget smartphone with a 6.72-inch IPS LCD display at 120Hz, Snapdragon 695 processor, 8GB RAM, 128GB storage, and a 108MP camera. It has a 5000mAh battery with 67W SUPERVOOC fast charging, which is faster than most in its price range. It runs OxygenOS 13 based on Android 13. Warranty is 1 year manufacturer warranty."
+  },
+  {
+    "id": "prod-sony-bravia-43",
+    "title": "Sony Bravia 43 inch 4K TV",
+    "category": "television",
+    "content": "The Sony Bravia 43-inch 4K TV is priced at ₹38,999. It features a 43-inch 4K UHD panel with Sony's X1 processor for upscaling, Android TV 11 with Google Assistant, Dolby Audio, and HDMI ARC support for soundbar connectivity. It has 3 HDMI ports and 2 USB ports. Wi-Fi and Ethernet are built in. The TV comes with a 2-year manufacturer warranty, which is longer than most competitors. It supports Netflix, Prime Video, and other streaming apps natively."
+  },
+  {
+    "id": "prod-skyworth-decoder",
+    "title": "Skyworth 32 inch HD Decoder",
+    "category": "decoder",
+    "content": "The Skyworth 32-inch HD Decoder is priced at ₹5,499. It is a satellite decoder supporting HD resolution, USB PVR recording to external drives, HDMI output, Electronic Programme Guide (EPG), and multi-language menus. It is currently out of stock. Warranty is 1 year manufacturer warranty. The decoder is compatible with most HD satellite dishes and supports standard satellite frequency bands."
+  },
+  {
+    "id": "prod-boat-rockerz-450",
+    "title": "boAt Rockerz 450 Headphones",
+    "category": "accessories",
+    "content": "The boAt Rockerz 450 is an over-ear Bluetooth headphone priced at ₹1,299. It features Bluetooth 5.0, 15-hour battery life, 40mm dynamic drivers, a foldable design for easy carrying, and a 3.5mm AUX input for wired use. It includes a built-in microphone. Warranty is 1 year manufacturer warranty. It is compatible with all Bluetooth-enabled devices including smartphones, tablets, and laptops."
+  },
+  {
+    "id": "prod-hdmi-cable",
+    "title": "HDMI Cable 2m 4K",
+    "category": "accessories",
+    "content": "The HDMI 2.0 4K Cable is priced at ₹499. It supports 4K resolution at 60Hz, gold-plated connectors for reliable signal transmission, and a braided nylon jacket for durability. Length is 2 metres. Compatible with all HDMI 2.0 devices including TVs, gaming consoles, and laptops. Warranty is 6 months."
+  },
+  {
+    "id": "prod-samsung-charger",
+    "title": "Samsung 45W USB-C Charger",
+    "category": "accessories",
+    "content": "The Samsung 45W USB-C Super Fast Charger is priced at ₹1,899. It supports USB Power Delivery and is compatible with Samsung Galaxy S series and A series phones. The charger uses USB-C on both the adapter and cable. It can charge a Galaxy A55 from 0 to 50% in approximately 30 minutes. Warranty is 1 year manufacturer warranty."
+  }
+]

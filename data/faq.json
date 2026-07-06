@@ -1,0 +1,52 @@
+[
+  {
+    "id": "faq-order-tracking",
+    "title": "How do I track my order?",
+    "content": "You can track your order by providing your order ID (format: ORD-001) to our support agent. The agent will look up the live status, estimated delivery date, and carrier information. Orders are updated in real time as they move through our fulfilment process. You will also receive email notifications when your order is shipped, out for delivery, and delivered."
+  },
+  {
+    "id": "faq-cancel-order",
+    "title": "How do I cancel my order?",
+    "content": "You can cancel an order that is in 'Confirmed' or 'Processing' status by contacting our support agent with your order ID. Orders that have already been Shipped or Delivered cannot be cancelled — you would need to initiate a return instead. Once cancelled, a full refund is processed within 5 to 7 business days to the original payment method."
+  },
+  {
+    "id": "faq-return-policy",
+    "title": "What is the return policy?",
+    "content": "TechZone offers a 10-day return window from the date of delivery for most products. Items must be in original packaging and undamaged condition. To initiate a return, contact our support agent with your order ID and the reason for the return. Electronics like smartphones and TVs may require a quality inspection before the refund is approved. Accessories are eligible for replacement or refund if found defective."
+  },
+  {
+    "id": "faq-warranty",
+    "title": "How does the warranty work?",
+    "content": "All products sold by TechZone come with manufacturer warranties. Smartphones and accessories typically carry a 1-year warranty. Sony Bravia TVs come with a 2-year warranty. The Skyworth decoder includes a 1-year warranty. Warranty covers manufacturing defects but does not cover physical damage, liquid damage, or damage caused by unauthorized repairs. To claim warranty, contact TechZone support with proof of purchase and describe the defect."
+  },
+  {
+    "id": "faq-delivery-time",
+    "title": "How long does delivery take?",
+    "content": "Standard delivery within metro cities takes 3 to 5 business days. Delivery to tier-2 and tier-3 cities takes 5 to 7 business days. Express delivery is available for an additional charge and delivers within 1 to 2 business days in eligible pin codes. Delivery times may be longer during peak sale periods or public holidays."
+  },
+  {
+    "id": "faq-payment-methods",
+    "title": "What payment methods are accepted?",
+    "content": "TechZone accepts credit cards, debit cards, UPI (including Google Pay, PhonePe, and Paytm), net banking, and EMI options. EMI is available on purchases above ₹5,000 on eligible credit cards. Cash on delivery is available for orders below ₹10,000 in eligible pin codes. All transactions are secured with SSL encryption."
+  },
+  {
+    "id": "faq-out-of-stock",
+    "title": "What happens if a product is out of stock?",
+    "content": "If a product is out of stock, you can request a restock notification by contacting our support agent. We will send you an email or SMS when the item becomes available again. The Skyworth 32-inch HD Decoder is currently out of stock and expected to be restocked within 2 to 3 weeks. Other products generally have continuous stock availability."
+  },
+  {
+    "id": "faq-emi-options",
+    "title": "Are EMI options available?",
+    "content": "Yes, TechZone offers no-cost EMI on select products and eligible credit cards. EMI tenures range from 3 to 24 months depending on the product price and your bank. For example, the Samsung Galaxy A55 at ₹32,999 can be purchased on 6-month no-cost EMI at approximately ₹5,500 per month. EMI eligibility is shown at checkout."
+  },
+  {
+    "id": "faq-contact-support",
+    "title": "How do I contact TechZone support?",
+    "content": "You can reach TechZone customer support through this AI assistant 24/7. For urgent matters, you can also call our helpline at 1800-TECH-ZONE (available Monday to Saturday, 9 AM to 7 PM IST) or email support@techzone.in. Response time for email queries is within 24 hours."
+  },
+  {
+    "id": "faq-smartphone-comparison",
+    "title": "How should I choose between smartphones?",
+    "content": "When choosing a smartphone, consider your budget, camera needs, battery life, and performance requirements. Under ₹20,000: the Xiaomi Redmi Note 13 (₹18,999) offers 108MP camera and 8GB RAM, while the OnePlus Nord CE 3 Lite (₹16,999) offers faster 67W charging. Between ₹20,000 and ₹35,000: the Samsung Galaxy A55 (₹32,999) provides IP67 water resistance, a premium AMOLED display, and Samsung Knox security. Our sales agent can help compare specific models based on your needs."
+  }
+]

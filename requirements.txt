@@ -1,0 +1,25 @@
+# eComBot — Python dependencies
+# Day 01-02: basic agent
+# Day 03:    tools + in-memory session state
+# Day 04:    PostgreSQL tools + Redis session persistence
+# Day 05-06: RAG with ChromaDB
+# Day 07:    LiteLLM gateway, routing, fallback
+#
+# Install:   pip install -r requirements.txt
+# Infra:     docker compose up -d   (Day 04+ only)
+
+google-adk>=2.1.0
+litellm>=1.86.0
+python-dotenv>=1.2.0
+
+# Day 04 — PostgreSQL + Redis
+psycopg2-binary>=2.9.9
+asyncpg>=0.30.0
+redis>=5.2.0
+SQLAlchemy>=2.0.0
+
+# Day 04 — ADK Redis session service (optional, graceful fallback if absent)
+adk-extra-services>=0.1.7
+
+# Day 05-06 — RAG
+chromadb>=1.0.0
