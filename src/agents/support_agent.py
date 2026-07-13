@@ -143,11 +143,18 @@ def _build_rag_instruction(ctx: ReadonlyContext) -> str:
     return f"{_BASE_INSTRUCTION}\n\n{_GROUNDING_RULES}\n\n{context_block}"
 
 
+# ── Guardrails (Day 13) — graceful if module not yet imported ──────────────
+try:
+    from src.guardrails import input_guardrail, output_guardrail, tool_guardrail
+    _GUARDRAILS_ENABLED = True
+except ImportError:
+    _GUARDRAILS_ENABLED = False
+
 # ── Agent factory ──────────────────────────────────────────────────────────
 
 def _make_support_agent(model: str) -> LlmAgent:
     instruction = _build_rag_instruction if _RAG_ENABLED else _BASE_INSTRUCTION
-    return LlmAgent(
+    kwargs = dict(
         name="ecombot_support",
         model=LiteLlm(model=model),
         instruction=instruction,
@@ -163,12 +170,15 @@ def _make_support_agent(model: str) -> LlmAgent:
             get_session_summary,
         ],
     )
+    if _GUARDRAILS_ENABLED:
+        kwargs["before_model_callback"] = input_guardrail
+        kwargs["after_model_callback"] = output_guardrail
+        kwargs["before_tool_callback"] = tool_guardrail
+    return LlmAgent(**kwargs)
 
 
 # ── Module-level agent instances ───────────────────────────────────────────
-# fast route: used for simple queries (order status, FAQ)
 support_agent = _make_support_agent(settings.fast_model)
-# deep route: used for complex flows (complaints, multi-step reasoning)
 support_agent_deep = _make_support_agent(settings.deep_model)
 
 # ADK Web auto-discovery requires a module-level `root_agent`.

@@ -64,14 +64,26 @@ Guidelines:
 Store domain: smartphones, TV decoders, accessories. Prices in ₹ (INR).
 """.strip()
 
-# ── Agent (uses deep model for stronger reasoning — Day 07) ────────────────
-sales_agent = LlmAgent(
+# ── Guardrails (Day 13) ────────────────────────────────────────────────────
+try:
+    from src.guardrails import input_guardrail, output_guardrail
+    _GUARDRAILS_ENABLED = True
+except ImportError:
+    _GUARDRAILS_ENABLED = False
+
+# ── Agent (deep model + guardrails — Day 07/13) ────────────────────────────
+_agent_kwargs = dict(
     name="ecombot_sales",
     model=LiteLlm(model=settings.deep_model),
     instruction=_INSTRUCTION,
     description=(
         "eComBot sales specialist — product discovery, budget filtering, "
-        "side-by-side comparisons, and purchase recommendations."
+        "side-by-side comparisons, and ReAct-style purchase recommendations."
     ),
     tools=[lookup_product],
 )
+if _GUARDRAILS_ENABLED:
+    _agent_kwargs["before_model_callback"] = input_guardrail
+    _agent_kwargs["after_model_callback"] = output_guardrail
+
+sales_agent = LlmAgent(**_agent_kwargs)

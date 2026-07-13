@@ -4,22 +4,42 @@
 # Day 04:    PostgreSQL tools + Redis session persistence
 # Day 05-06: RAG with ChromaDB
 # Day 07:    LiteLLM gateway, routing, fallback
+# Day 08:    FastMCP tool servers
+# Day 09:    Multi-agent orchestration
+# Day 10:    Chainlit generative UI
+# Day 11:    Voice pipeline (STT / TTS)
+# Day 12:    Reasoning loop + LangSmith tracing + PromptFoo eval
+# Day 13:    Guardrails (input / output / tool)
 #
 # Install:   pip install -r requirements.txt
 # Infra:     docker compose up -d   (Day 04+ only)
 
+# ── Core (all days) ────────────────────────────────────────────────────────
 google-adk>=2.1.0
 litellm>=1.86.0
 python-dotenv>=1.2.0
 
-# Day 04 — PostgreSQL + Redis
+# ── Day 04 — PostgreSQL + Redis ────────────────────────────────────────────
 psycopg2-binary>=2.9.9
 asyncpg>=0.30.0
 redis>=5.2.0
 SQLAlchemy>=2.0.0
+adk-extra-services>=0.1.7       # RedisSessionService (optional)
 
-# Day 04 — ADK Redis session service (optional, graceful fallback if absent)
-adk-extra-services>=0.1.7
-
-# Day 05-06 — RAG
+# ── Day 05-06 — RAG ────────────────────────────────────────────────────────
 chromadb>=1.0.0
+
+# ── Day 08 — FastMCP ───────────────────────────────────────────────────────
+mcp>=1.0.0                      # includes FastMCP
+
+# ── Day 10 — Chainlit UI ───────────────────────────────────────────────────
+chainlit>=2.0.0
+
+# ── Day 11 — Voice pipeline ────────────────────────────────────────────────
+sounddevice>=0.4.6              # microphone capture
+soundfile>=0.12.1               # audio file I/O
+numpy>=1.24.0                   # audio processing
+requests>=2.32.0                # STT/TTS HTTP calls
+
+# ── Day 12 — Observability + Eval ─────────────────────────────────────────
+langsmith>=0.1.0                # LangSmith tracing (optional, no-op without key)
